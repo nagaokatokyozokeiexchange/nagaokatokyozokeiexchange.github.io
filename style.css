@@ -179,3 +179,16 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
 .chromium-glow .laser-strokes{filter:drop-shadow(0 0 .025px #ffc1ef) drop-shadow(0 0 .075px #ff31c7) drop-shadow(0 0 .16px #f600ae)}
 .chromium-glow .particle-drift{animation-play-state:paused}
 .chromium-glow .laser-section.is-visible .particle-drift{animation-play-state:running}
+
+/* particles profile */
+.particles-members{display:grid;gap:1rem;margin-top:.25rem}
+.particles-members h4{margin:0;font-size:1rem;font-weight:600;letter-spacing:.04em}
+.particles-members h4 span{font-size:.88em;margin-left:.5em}
+.overview .profile-text .particles-instagram{margin:0;font-size:1rem;line-height:1.5;font-weight:500}
+.particles-members a{color:#efb5dd;text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
+.particles-members a:hover{color:#ff83d9}
+.particles-member-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 1.5rem}
+.particles-member-list li{display:grid;align-content:start;gap:.15rem;font-size:.9375rem;line-height:1.5}
+.member-name{display:flex;flex-wrap:wrap;column-gap:.55em}
+.member-name [lang="en"]{color:#ddd}
+@media(max-width:480px){.particles-member-list{grid-template-columns:1fr;gap:.8rem}}
