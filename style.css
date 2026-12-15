@@ -192,3 +192,11 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
 .member-name{display:flex;flex-wrap:wrap;column-gap:.55em}
 .member-name [lang="en"]{color:#ddd}
 @media(max-width:480px){.particles-member-list{grid-template-columns:1fr;gap:.8rem}}
+
+.press-gallery-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: clamp(16px, 1.35vw, 20px);
+  line-height: 1.6;
+  color: #fff;
+}
