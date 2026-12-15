@@ -275,3 +275,39 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
     padding-bottom: 70px;
   }
 }
+
+.exhibition-youtube > h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(16px, 1.35vw, 20px);
+  line-height: 1.6;
+  color: #fff;
+}
+
+.exhibition-video-credits {
+  margin-top: 1.25rem;
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.exhibition-video-credits p,
+.exhibition-video-credits h3,
+.exhibition-video-credits dl {
+  margin: 0 0 0.85em;
+}
+
+.exhibition-video-credits h3 {
+  font-size: inherit;
+}
+
+.exhibition-video-credits dt {
+  font-weight: 700;
+}
+
+.exhibition-video-credits dd {
+  margin: 0;
+}
+
+.exhibition-video-credits dd + dt {
+  margin-top: 0.85em;
+}
