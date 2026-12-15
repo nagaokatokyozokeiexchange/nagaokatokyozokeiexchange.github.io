@@ -200,3 +200,45 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
   line-height: 1.6;
   color: #fff;
 }
+
+.exhibition-social-links {
+  width: min(100% - 48px, 660px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px clamp(18px, 3vw, 32px);
+  color: #fff;
+}
+
+.exhibition-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  min-height: 44px;
+  color: inherit;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.exhibition-social-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.exhibition-social-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.exhibition-social-links svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 600px) {
+  .exhibition-social-links {
+    width: min(100% - 40px, 420px);
+  }
+}
