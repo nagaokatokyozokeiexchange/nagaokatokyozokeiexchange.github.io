@@ -202,8 +202,8 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
 }
 
 .exhibition-social-links {
-  width: min(100% - 48px, 660px);
-  margin: 0 auto;
+  max-width: 100%;
+  justify-content: flex-start;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -235,10 +235,4 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
   flex: none;
   width: 20px;
   height: 20px;
-}
-
-@media (max-width: 600px) {
-  .exhibition-social-links {
-    width: min(100% - 40px, 420px);
-  }
 }
