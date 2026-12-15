@@ -97,7 +97,7 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
 
 /* Keep the artwork at a consistent width, including the taller artists page. */
 .laser-section svg{width:min(100%,calc(75svh * 1.51275));max-width:1050px;max-height:none}
-.exhibition-details,.press-gallery{--exhibition-inset:max(24px,calc((100% - 820px) / 2))}
+.exhibition-details,.press-gallery,.exhibition-youtube{--exhibition-inset:max(24px,calc((100% - 820px) / 2))}
 .exhibition-details{align-items:flex-start;text-align:left;padding-inline:var(--exhibition-inset)}
 
 /* Let the opening title breathe before the overview enters. */
@@ -254,4 +254,24 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
 
 .exhibition-instagram-post a {
   color: inherit;
+}
+
+.exhibition-youtube {
+  width: min(100% - 48px, 660px);
+  margin-inline-start: var(--exhibition-inset);
+  padding-bottom: 90px;
+}
+
+.exhibition-youtube iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .exhibition-youtube {
+    width: min(100% - 48px, 420px);
+    padding-bottom: 70px;
+  }
 }
