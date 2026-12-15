@@ -236,3 +236,21 @@ html{overflow-x:clip;overflow-y:auto}body{overflow:visible}body.is-playing{overf
   width: 20px;
   height: 20px;
 }
+
+.exhibition-instagram-post {
+  width: 100%;
+  max-width: 540px;
+}
+
+.exhibition-instagram-post .instagram-media {
+  margin: 0;
+}
+
+.exhibition-instagram-post iframe.instagram-media {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.exhibition-instagram-post a {
+  color: inherit;
+}
